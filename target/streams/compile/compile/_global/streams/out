@@ -1,0 +1,4 @@
+[0m[[0m[31merror[0m] [0m[0m/home/emma/famaf/labparadigmas/parcial1lab/parcial-10-04-26/skeleton/src/main/scala/Mainparcial.scala:175:57: value s is not a member of Some[Int][0m
+[0m[[0m[31merror[0m] [0m[0m                      try { Some(jvalue.extract[Int]) } s[0m
+[0m[[0m[31merror[0m] [0m[0m                                                        ^[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m
